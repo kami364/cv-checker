@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Review a CV against a job description with AI." />
+    <title>CV Checker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">AI CAREER TOOL</p>
+        <h1>CV Checker</h1>
+        <p>Paste a CV and job description to get a practical match review.</p>
+      </header>
+
+      <form id="review-form" class="card">
+        <div class="form-grid">
+          <label>
+            <span>CV text</span>
+            <textarea id="cv" name="cv" required maxlength="30000"
+              placeholder="Paste the candidate's CV text here..."></textarea>
+          </label>
+
+          <label>
+            <span>Job description</span>
+            <textarea id="job" name="job" required maxlength="30000"
+              placeholder="Paste the job description here..."></textarea>
+          </label>
+        </div>
+
+        <div class="actions">
+          <button id="submit-button" type="submit">Check CV match</button>
+          <p id="status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <section id="result-card" class="card result-card" hidden>
+        <h2>Review</h2>
+        <div id="result"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
